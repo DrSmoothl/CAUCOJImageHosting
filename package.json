@@ -1,0 +1,16 @@
+{
+  "name": "image-hosting",
+  "version": "1.0.0",
+  "description": "Simple image hosting service with React frontend and Express backend",
+  "scripts": {
+    "install:all": "cd backend && bun install && cd ../frontend && bun install",
+    "dev:backend": "cd backend && bun run dev",
+    "dev:frontend": "cd frontend && bun run dev",
+    "build:frontend": "cd frontend && bun run build",
+    "build": "bun run build:frontend && cd backend && bun run build",
+    "start": "cd backend && bun run start"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
